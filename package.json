@@ -1,0 +1,27 @@
+{
+  "name": "codealpha-realtime-communication-app",
+  "version": "1.0.0",
+  "description": "CodeAlpha Full Stack Task 4: Real-Time Communication App with WebRTC Video/Screen Sharing, Socket.IO, Whiteboard, Encrypted File Sharing, and Auth",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "codealpha",
+    "webrtc",
+    "socketio",
+    "whiteboard",
+    "e2ee"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "socket.io": "^4.8.3"
+  }
+}

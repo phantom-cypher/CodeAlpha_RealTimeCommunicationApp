@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In — PulseMeet</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">
+      <span class="brand-mark">P</span>
+      <span>PulseMeet</span>
+    </a>
+  </header>
+
+  <main>
+    <div class="auth-card">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.4rem;margin-bottom:1.1rem;background:var(--bg);padding:0.25rem;border-radius:var(--radius-sm);">
+        <button class="tab-btn active" id="tab-login" type="button">Sign In</button>
+        <button class="tab-btn" id="tab-register" type="button">Create Account</button>
+      </div>
+
+      <div id="auth-error" class="alert-error" style="display:none;"></div>
+
+      <form id="login-form" style="display:grid;gap:0.85rem;">
+        <div class="field">
+          <label for="login-email">Email</label>
+          <input class="input" id="login-email" type="email" required placeholder="ava@pulsemeet.app" />
+        </div>
+        <div class="field">
+          <label for="login-password">Password</label>
+          <input class="input" id="login-password" type="password" required placeholder="Enter password" />
+        </div>
+        <button class="btn btn-primary" type="submit">Sign In</button>
+        <button class="btn btn-outline btn-sm" id="demo-fill-btn" type="button">
+          Fill Demo Account (ava@pulsemeet.app)
+        </button>
+      </form>
+
+      <form id="register-form" style="display:none;gap:0.85rem;">
+        <div class="field">
+          <label for="reg-name">Full Name</label>
+          <input class="input" id="reg-name" type="text" required minlength="2" placeholder="Kenji Sato" />
+        </div>
+        <div class="field">
+          <label for="reg-email">Email</label>
+          <input class="input" id="reg-email" type="email" required placeholder="kenji@pulsemeet.app" />
+        </div>
+        <div class="field">
+          <label for="reg-password">Password (min 6 characters)</label>
+          <input class="input" id="reg-password" type="password" required minlength="6" placeholder="Create password" />
+        </div>
+        <button class="btn btn-primary" type="submit">Create Account</button>
+      </form>
+    </div>
+  </main>
+
+  <script type="module" src="/js/auth.js"></script>
+</body>
+</html>
