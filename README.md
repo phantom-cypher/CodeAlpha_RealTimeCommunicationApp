@@ -35,3 +35,8 @@ Seeded demo accounts share the password `password123`:
    ```bash
    npm test
    ```
+---
+
+## Author & Portfolio
+
+Built by **Bright Bentum Eshun (DEV CYPHER)** — explore more projects and technical writing at **[https://phantom-cypher.github.io/](https://phantom-cypher.github.io/)**.
