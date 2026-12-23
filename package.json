@@ -18,6 +18,7 @@
   ],
   "license": "MIT",
   "dependencies": {
+    "@netlify/server": "^0.2.4",
     "bcryptjs": "^3.0.3",
     "cookie-parser": "^1.4.7",
     "express": "^5.2.1",
